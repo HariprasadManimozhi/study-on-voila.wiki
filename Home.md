@@ -5,10 +5,10 @@ Voilà allows you to convert a Jupyter Notebook into an interactive standalone w
 
 Following are the features Voila provides:
 
-Renders Jupyter interactive widgets: It supports Jupyter widget libraries including bqplot, ipyleafet, ipyvolume, ipympl, ipysheet, plotly, and ipywebrtc.
-Prevents arbitrary code execution: It does not allow arbitrary code execution by consumers of dashboards.
-A language-agnostic dashboarding system: Voila is built upon Jupyter standard protocols and file formats enabling it to work with any Jupyter kernel (C++, Python, Julia).
-Includes custom template system for better extensibility: It provides a flexible template system to produce rich application layouts.
+* Renders Jupyter interactive widgets: It supports Jupyter widget libraries including bqplot, ipyleafet, ipyvolume, ipympl, ipysheet, plotly, and ipywebrtc.
+* Prevents arbitrary code execution: It does not allow arbitrary code execution by consumers of dashboards.
+* A language-agnostic dashboarding system: Voila is built upon Jupyter standard protocols and file formats enabling it to work with any Jupyter kernel (C++, Python, Julia).
+* Includes custom template system for better extensibility: It provides a flexible template system to produce rich application layouts.
 
 * [Official documentation](https://voila.readthedocs.io/en/stable/index.html)
 * [Voila - Create a Standalone App From Jupyter Notebook](https://neurohive.io/en/news/voila-lets-you-create-a-standalone-app-from-your-jupyter-notebook/)
