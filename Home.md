@@ -10,7 +10,10 @@ Following are the features Voila provides:
 * A language-agnostic dashboarding system: Voila is built upon Jupyter standard protocols and file formats enabling it to work with any Jupyter kernel (C++, Python, Julia).
 * Includes custom template system for better extensibility: It provides a flexible template system to produce rich application layouts.
 
+
+### References:
 * [Official documentation](https://voila.readthedocs.io/en/stable/index.html)
+* [Voila - Jupyter blog](https://blog.jupyter.org/and-voil%C3%A0-f6a2c08a4a93)
 * [Voila - Create a Standalone App From Jupyter Notebook](https://neurohive.io/en/news/voila-lets-you-create-a-standalone-app-from-your-jupyter-notebook/)
 * [Deploy a Jupyter Notebook Online with Voila and Heroku](https://pythonforundergradengineers.com/deploy-jupyter-notebook-voila-heroku.html)
 
