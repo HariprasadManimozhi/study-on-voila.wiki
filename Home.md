@@ -19,3 +19,5 @@ Following are the features Voila provides:
 
 ### Other libraries:
 [Jupyter Dashboarding — Voila Vs Panel Vs Dash](https://medium.com/informatics-lab/jupyter-dashboarding-some-thoughts-on-voila-panel-and-dash-b84df9c9482f)
+
+### Streamlit vs. Dash vs. Shiny vs. Voila vs. Flask vs. Jupyter - [Comparing data dashboarding tools and frameworks](https://www.datarevenue.com/en-blog/data-dashboarding-streamlit-vs-dash-vs-shiny-vs-voila)
